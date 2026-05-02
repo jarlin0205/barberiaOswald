@@ -1,0 +1,5 @@
+2026/03/31-22:39:44.368 5cec Creating DB C:\Users\LENOVO\Desktop\oswal\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/03/31-22:39:44.414 5cec Reusing MANIFEST C:\Users\LENOVO\Desktop\oswal\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/31-22:39:44.427 5cec Recovering log #28
+2026/03/31-22:39:44.488 5cec Reusing old log C:\Users\LENOVO\Desktop\oswal\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000028.log 
+2026/03/31-22:39:44.490 5cec Delete type=2 #30

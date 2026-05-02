@@ -1,0 +1,4 @@
+2026/03/31-22:39:36.997 4e40 Creating DB C:\Users\LENOVO\Desktop\oswal\.wwebjs_auth\session\Default\shared_proto_db since it was missing.
+2026/03/31-22:39:37.452 4e40 Reusing MANIFEST C:\Users\LENOVO\Desktop\oswal\.wwebjs_auth\session\Default\shared_proto_db/MANIFEST-000001
+2026/03/31-22:39:37.546 4e40 Recovering log #3
+2026/03/31-22:39:37.547 4e40 Reusing old log C:\Users\LENOVO\Desktop\oswal\.wwebjs_auth\session\Default\shared_proto_db/000003.log 
